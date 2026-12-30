@@ -22,9 +22,9 @@
 
 ```mermaid
 flowchart TD
-    A["β₂-Adrenergic Agonists"] --> B["SABA"]
-    A --> C["LABA"]
-    A --> D["Ultra-LABA"]
+    A["Beta-2 Adrenergic Agonists"] --> B["Short-acting (SABA)"]
+    A --> C["Long-acting (LABA)"]
+    A --> D["Ultra-long-acting"]
     B --> B1["Salbutamol"]
     B --> B2["Levosalbutamol"]
     B --> B3["Terbutaline"]
